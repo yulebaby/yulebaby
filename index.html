@@ -1,46 +1,112 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
     <meta charset="UTF-8">
-    <title>个人简介主页</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的个人介绍</title>
     <style>
-        *{
-            margin: 0;
-            padding: 0;
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            line-height: 1.8;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px 0;
+        }
+        th, td {
+            border: 1px solid #bdc3c7;
+            padding: 10px;
+        }
+        th {
+            background-color: #ecf0f1;
+            text-align: left;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        form {
+            border: 1px solid #bdc3c7;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 30px;
+        }
+        input, select, textarea {
+            margin: 8px 0;
+            padding: 5px;
+            width: 100%;
             box-sizing: border-box;
         }
-        body{
-            background-color: #f0f4f8;
-            font-family: 微软雅黑;
-        }
-        .card{
-            width: 500px;
-            background: #fff;
-            margin: 80px auto;
-            padding: 50px;
-            border-radius: 20px;
-            box-shadow: 0 5px 20px #ddd;
-            text-align: center;
-        }
-        h1{
-            color: #222;
-            margin-bottom: 30px;
-        }
-        p{
-            font-size: 18px;
-            color: #555;
-            line-height: 2.2;
+        .btn-group input {
+            width: auto;
+            margin-right: 10px;
+            padding: 8px 16px;
+            cursor: pointer;
         }
     </style>
 </head>
 <body>
-    <div class="card">
-        <h1>个人自我介绍</h1>
-        <p>姓名：小明</p >
-        <p>专业：信息管理与信息系统</p >
-        <p>爱好：听音乐</p >
-        <p>个人介绍：热爱生活</p >
-        <p>联系方式：123456789</p >
-    </div>
+
+    <h1>👋 你好，我是 [你的名字]</h1>
+
+    <h2>📋 基本信息</h2>
+    <table>
+        <tr>
+            <th>项目</th>
+            <th>详情</th>
+        </tr>
+        <tr>
+            <td>姓名</td>
+            <td>[小明]</td>
+        </tr>
+        <tr>
+            <td>专业</td>
+            <td>[信息管理与信息系统]</td>
+        </tr>
+        <tr>
+            <td>兴趣方向</td>
+            <td>听音乐</td>
+        </tr>
+        <tr>
+            <td>性格</td>
+            <td>热爱生活</td>
+        </tr>
+    </table>
+
+    <h2>🔗 我的常用链接</h2>
+    <ul>
+        <li>NCBI Gene数据库：<a href="https://www.ncbi.nlm.nih.gov/gene/" " target="_blank">点击访问</a></li>
+    </ul>
+
+    <h2>📝 给我留言</h2>
+    <form name="form1" method="post" action="#">
+        姓名：<br>
+        <input type="text" name="留言人" maxlength="50"><br>
+        性别：<br>
+        <input type="radio" name="性别" value="男" checked>男
+        <input type="radio" name="性别" value="女">女<br>
+        留言内容：<br>
+        <textarea name="留言" rows="5"></textarea><br>
+        <div class="btn-group">
+            <input type="submit" name="Submit" value="提交">
+            <input type="reset" name="Submit2" value="重置">
+        </div>
+    </form>
+
 </body>
 </html>
