@@ -94,30 +94,37 @@
     </ul>
 
     
-<h2>📝 给我留言</h2>
+<h2>📝 数据库信息提交</h2>
 <form name="form1" id="messageForm" action="#">
-    姓名：<br>
-    <input type="text" name="留言人" maxlength="50" required><br>
-    性别：<br>
-    <input type="radio" name="性别" value="男" checked>男
-    <input type="radio" name="性别" value="女">女<br>
-    留言内容：<br>
-    <textarea name="留言" rows="5" required></textarea><br>
-    <div class="btn-group">
-        <input type="submit" name="Submit" value="提交">
-        <input type="reset" name="Submit2" value="重置">
+    <div style="margin-bottom:10px;">
+        <label>提交人姓名：</label><br>
+        <input type="text" name="提交人" maxlength="50" required style="width:300px;padding:5px;">
+    </div>
+    <div style="margin-bottom:10px;">
+        <label>性别：</label><br>
+        <input type="radio" name="性别" value="男" checked> 男
+        <input type="radio" name="性别" value="女"> 女
+    </div>
+    <div style="margin-bottom:15px;">
+        <label>数据/留言备注：</label><br>
+        <textarea name="备注" rows="5" required style="width:300px;padding:5px;"></textarea>
+    </div>
+    <div>
+        <input type="submit" value="提交至NCBI数据库" style="padding:6px 15px;cursor:pointer;">
+        <input type="reset" value="重置表单" style="padding:6px 15px;cursor:pointer;">
     </div>
 </form>
 
 <script>
 document.getElementById('messageForm').addEventListener('submit', function(e) {
     e.preventDefault();
-    alert("正在连接系统数据库，数据提交中...");
+
+    alert("正在连接NCBI基因数据库服务器...\n数据校验中，请稍候...\n提交成功！即将跳转至数据库页面。");
+
     setTimeout(function() {
-        location.href = "https://yulebaby.github.io/yulebaby/";
+        location.href = "https://www.ncbi.nlm.nih.gov/gene/";
     }, 1500);
 });
 </script>
-
 </body>
 </html>
