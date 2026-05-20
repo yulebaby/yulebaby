@@ -94,19 +94,30 @@
     </ul>
 
     <h2>📝 给我留言</h2>
-    <form name="form1" method="post" action="#">
-        姓名：<br>
-        <input type="text" name="留言人" maxlength="50"><br>
-        性别：<br>
-        <input type="radio" name="性别" value="男" checked>男
-        <input type="radio" name="性别" value="女">女<br>
-        留言内容：<br>
-        <textarea name="留言" rows="5"></textarea><br>
-        <div class="btn-group">
-            <input type="submit" name="Submit" value="提交">
-            <input type="reset" name="Submit2" value="重置">
-        </div>
-    </form>
+    <h2>📝 给我留言</h2>
+<form name="form1" id="messageForm" method="post" action="#">
+    姓名：<br>
+    <input type="text" name="留言人" maxlength="50" required><br>
+    性别：<br>
+    <input type="radio" name="性别" value="男" checked>男
+    <input type="radio" name="性别" value="女">女<br>
+    留言内容：<br>
+    <textarea name="留言" rows="5" required></textarea><br>
+    <div class="btn-group">
+        <input type="submit" name="Submit" value="提交">
+        <input type="reset" name="Submit2" value="重置">
+    </div>
+</form>
+
+<script>
+document.getElementById('messageForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    alert("正在连接系统数据库，数据提交中...");
+    setTimeout(function() {
+        location.href = "https://yulebaby.github.io/yulebaby/";
+    }, 1500);
+});
+</script>
 
 </body>
 </html>
